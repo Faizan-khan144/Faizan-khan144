@@ -30,7 +30,7 @@
 <span style="color:#e4e4e7">ship first</span>, <span style="color:#e4e4e7">polish later</span>, <span style="color:#e4e4e7">learn from what ships</span>.
 
 <span style="color:#22d3ee">you</span>@<span style="color:#67e8f9">luveia</span>:<span style="color:#34d399">~</span>$ git commit -m <span style="color:#34d399">"build things people can use"</span>
-<span style="color:#8be9fd">✓ committed</span> <span style="color:#71717a">→</span> <span style="color:#22d3ee">luveia.pages.dev</span> <span style="color:#22d3ee">█</span></pre>
+<span style="color:#8be9fd">✓ committed</span> <span style="color:#71717a">→</span> <span style="color:#22d3ee">luveia.pages.dev</span> <span style="color:#22d3ee">↗</span></pre>
 
 </div>
 
@@ -57,7 +57,7 @@
 
 ![Followers](https://img.shields.io/github/followers/Faizan-khan144?style=flat&logo=github&label=Followers&color=22d3ee)
 ![Stars](https://img.shields.io/github/stars/Faizan-khan144?style=flat&logo=github&label=Stars&color=0891b2)
-![Repos](https://img.shields.io/badge/Repos-30%2B-0B0B0C?style=flat&logo=github&logoColor=22d3ee)
+![Repos](https://img.shields.io/badge/Public%20Repos-40%2B-0B0B0C?style=flat&logo=github&logoColor=22d3ee)
 ![Views](https://komarev.com/ghpvc/?username=Faizan-khan144&label=Profile+Views&color=22d3ee&style=flat)
 
 </div>
@@ -71,7 +71,7 @@
 | | |
 | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="24" /> **Building** | **Founder @ [Luveia](https://luveia.pages.dev)** — web design & development studio + client sites (private) <br> **Co-founder @ [Robispera](https://github.com/RobySpera/)** |
-| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="24" /> **Shipped** | [OpenTrace](https://opentrace-faizan.vercel.app), [DevDock](https://faizan-khan144.github.io/devdock/), [EduBoard PRO](https://github.com/Faizan-khan144/eduboard-pro) & more |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="24" /> **Shipped** | [OpenTrace](https://opentrace-faizan.vercel.app), [Kerning Club](https://kerning-club.vercel.app), [Typens](https://github.com/Faizan-khan144/typens), [Medigyo](https://medigyo.vercel.app), [DevDock](https://faizan-khan144.github.io/devdock/) & more |
 | <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Books.png" width="24" /> **Learning** | Full Stack (MERN) · Python — DigiSkills Pakistan |
 | <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Thumbs%20Up.png" width="24" /> **Open to** | Remote frontend / React opportunities + studio clients |
 
